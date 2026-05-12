@@ -1,0 +1,33 @@
+# Godot
+.godot/
+*.godot/
+*.so
+*.dll
+*.exe
+*.os
+*.zip
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Compilación
+*.o
+*.a
+*.lib
+
+# Guardado
+user://
+*.json
+!game_data/
+
+# Backup
+*.bak
+*.backup

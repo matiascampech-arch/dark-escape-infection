@@ -1,0 +1,46 @@
+[gd_resource type="ProjectSettings" format=3]
+
+config_version = 5
+
+[application]
+
+config/name="Dark Escape: Infection"
+config/description="Original survival horror game - First person perspective"
+config/version="0.1.0"
+run/main_scene="res://scenes/main_menu.tscn"
+config/features=PackedStringArray("4.0", "forward_plus")
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/resizable=true
+window/stretch/mode="canvas_items"
+window/vsync/vsync_mode=1
+
+[input]
+
+move_forward={"deadzone": 0.5, "events": [Object(InputEventKey, "keycode": 87)]}
+move_backward={"deadzone": 0.5, "events": [Object(InputEventKey, "keycode": 83)]}
+move_left={"deadzone": 0.5, "events": [Object(InputEventKey, "keycode": 65)]}
+move_right={"deadzone": 0.5, "events": [Object(InputEventKey, "keycode": 68)]}
+jump={"deadzone": 0.5, "events": [Object(InputEventKey, "keycode": 32)]}
+sprint={"deadzone": 0.5, "events": [Object(InputEventKey, "keycode": 4194325)]}
+shoot={"deadzone": 0.5, "events": [Object(InputEventMouseButton, "button_index": 1)]}
+reload={"deadzone": 0.5, "events": [Object(InputEventKey, "keycode": 82)]}
+flashlight={"deadzone": 0.5, "events": [Object(InputEventKey, "keycode": 70)]}
+interact={"deadzone": 0.5, "events": [Object(InputEventKey, "keycode": 69)]}
+inventory={"deadzone": 0.5, "events": [Object(InputEventKey, "keycode": 73)]}
+pause={"deadzone": 0.5, "events": [Object(InputEventKey, "keycode": 4194305)]}
+
+[physics]
+
+3d/default_gravity=9.8
+
+[rendering]
+
+textures/vram_compression/import_etc2_astc=true
+textures/default_filters/use_nearest=true
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=0
+environment/ambient_light/ambient_light_source=1
+environment/ambient_light/ambient_light_intensity=0.5
